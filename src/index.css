@@ -1,0 +1,38 @@
+.card{
+  border: 1px solid black;
+  width: 200px;
+  padding: 10px;
+}
+
+.card-section{
+  display: flex;
+  gap: 20px;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 20px;
+  margin-bottom: 10px;
+  border: 1px solid black;
+}
+.footer{
+  text-align: center;
+  padding-inline: 20px;
+  margin-top: 10px;
+  border: 1px solid black;
+}
+
+.fetch-button{
+  padding: 8px;
+  background-color: rgb(70, 104, 255);
+  color: white;
+  border: none;
+  margin-bottom: 10px;
+  cursor: pointer; /* Cursor changes to pointer when hovering above button */ 
+}
+
+.product-image{
+  width: 200px;
+  height: 200px;
+}
